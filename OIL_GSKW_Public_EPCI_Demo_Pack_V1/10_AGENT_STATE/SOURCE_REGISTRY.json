@@ -1,0 +1,123 @@
+[
+  {
+    "Source_ID": "SRC-001",
+    "Title": "Brief Summary of the Block: KG/OSDSF/GSKW/2018",
+    "Document_Type": "Project Brief",
+    "Publisher": "Environment Clearance Portal",
+    "Document_Date": "2019-11-08",
+    "Pages": 2,
+    "Use": "Block background, operator, fields, contract dates",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://environmentclearance.nic.in/writereaddata/Online/TOR/08_Nov_2019_151311787M86V25YZBriefsummaryoftheDSFblock.pdf"
+  },
+  {
+    "Source_ID": "SRC-002",
+    "Title": "EOI for Project Management Consultancy for KG/OSDSF/GSKW/2018",
+    "Document_Type": "EOI / PMC Scope",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2021",
+    "Pages": 6,
+    "Use": "Development concept and PMC phases",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/eoi/NIT_OIL_KGB_EOI_55.pdf"
+  },
+  {
+    "Source_ID": "SRC-003",
+    "Title": "Pre-Tender Conference Invitation OIL/KGB/DSF-II/DEV-002/2022",
+    "Document_Type": "Pre-Tender Technical Brief",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2022",
+    "Pages": 10,
+    "Use": "Facilities, platform parameters, pipeline lengths and terminals",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/eoi/NIT_OIL_KGB_DSF-II_DEV-002_2022.pdf"
+  },
+  {
+    "Source_ID": "SRC-004",
+    "Title": "Tender CEG2786P23 - LSTK/EPCI Offshore Platforms, Pipelines and Facilities",
+    "Document_Type": "Core Tender",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": 245,
+    "Use": "EPCI scope, planning, reporting, survey and marine constraints",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/NIT_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-005",
+    "Title": "Amendment No. 1 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": "",
+    "Use": "Tender version-control test",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME1_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-006",
+    "Title": "Amendment No. 2 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": "",
+    "Use": "Survey-data access and tender update",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME2_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-007",
+    "Title": "Amendment No. 5 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": "",
+    "Use": "Tender version-control test",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME5_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-008",
+    "Title": "Amendment No. 6 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023-07-01",
+    "Pages": 10,
+    "Use": "8/18/20-month milestones, West tripod and technical changes",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME6_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-009",
+    "Title": "Amendment No. 7 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": "",
+    "Use": "Tender version-control test",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME7_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-010",
+    "Title": "Amendment No. 8 to Tender CEG2786P23",
+    "Document_Type": "Tender Amendment",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2023",
+    "Pages": "",
+    "Use": "Tender version-control test",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/global/AME8_CEG2786P23.pdf"
+  },
+  {
+    "Source_ID": "SRC-011",
+    "Title": "Pre-Tender OIL/KGB/DSF-II/DEV-001/2022 - Drilling Unit",
+    "Document_Type": "Drilling Pre-Tender Brief",
+    "Publisher": "Oil India Limited",
+    "Document_Date": "2022",
+    "Pages": "",
+    "Use": "Adjacent drilling and marine-logistics context",
+    "Data_Class": "PUBLIC-FACT",
+    "URL": "https://www.oil-india.com/files/oldtender/eoi/NIT_OIL_KGB_DSF-II_DEV-001_2022.pdf"
+  }
+]

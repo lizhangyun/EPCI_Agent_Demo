@@ -1,0 +1,22 @@
+{
+  "DCE-1": "FAC-DCE1",
+  "East Platform": "FAC-DCE1",
+  "East Wellhead Platform": "FAC-DCE1",
+  "DCW-2": "FAC-DCW2",
+  "West Platform": "FAC-DCW2",
+  "West Wellhead Platform": "FAC-DCW2",
+  "West Tripod": "FAC-DCW2",
+  "GEOT": "FAC-GEOT",
+  "GWOT": "FAC-GWOT",
+  "WHCP": "MAT-DCE-WHCP",
+  "RTU": "MAT-DCE-WHCP",
+  "WHCP/RTU": "MAT-DCE-WHCP",
+  "Wellhead Control Panel": "MAT-DCE-WHCP",
+  "HLV": "VES-HLV-01",
+  "Heavy Lift Vessel": "VES-HLV-01",
+  "Derrick Barge": "VES-HLV-01",
+  "PGTR": "MS-004",
+  "Performance Guarantee Test Run": "MS-004",
+  "Jacket Milestone": "MS-002",
+  "Topsides Milestone": "MS-003"
+}

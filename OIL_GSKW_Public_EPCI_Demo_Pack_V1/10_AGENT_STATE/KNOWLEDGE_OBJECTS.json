@@ -1,0 +1,3106 @@
+[
+  {
+    "object_id": "PROJECT-OIL-GSKW",
+    "object_type": "Project",
+    "canonical_name": "Oil India KG/OSDSF/GSKW/2018 Demo",
+    "aliases": [
+      "GSKW Project",
+      "OIL GSKW"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "WBS-1.0",
+    "object_type": "WBS",
+    "canonical_name": "Project Management & Controls",
+    "aliases": [
+      "1.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-2.0",
+    "object_type": "WBS",
+    "canonical_name": "Surveys & Site Data",
+    "aliases": [
+      "2.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-3.0",
+    "object_type": "WBS",
+    "canonical_name": "Engineering & Design",
+    "aliases": [
+      "3.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-4.0",
+    "object_type": "WBS",
+    "canonical_name": "East Platform DCE-1",
+    "aliases": [
+      "4.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-5.0",
+    "object_type": "WBS",
+    "canonical_name": "West Platform DCW-2",
+    "aliases": [
+      "5.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-6.0",
+    "object_type": "WBS",
+    "canonical_name": "East Pipeline to GEOT",
+    "aliases": [
+      "6.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-7.0",
+    "object_type": "WBS",
+    "canonical_name": "West Pipeline to GWOT",
+    "aliases": [
+      "7.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-8.0",
+    "object_type": "WBS",
+    "canonical_name": "Onshore Terminals GEOT/GWOT",
+    "aliases": [
+      "8.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-9.0",
+    "object_type": "WBS",
+    "canonical_name": "Marine Installation",
+    "aliases": [
+      "9.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WBS-10.0",
+    "object_type": "WBS",
+    "canonical_name": "Commissioning & Handover",
+    "aliases": [
+      "10.0"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "FAC-DCE1",
+    "object_type": "Facility",
+    "canonical_name": "East Wellhead Platform DCE-1",
+    "aliases": [
+      "DCE-1",
+      "East Platform",
+      "East Wellhead Platform"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "FAC-DCW2",
+    "object_type": "Facility",
+    "canonical_name": "West Wellhead Platform DCW-2",
+    "aliases": [
+      "DCW-2",
+      "West Platform",
+      "West Wellhead Platform",
+      "West Tripod"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003",
+      "SRC-008"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "FAC-EPL",
+    "object_type": "Facility",
+    "canonical_name": "East Pipeline System",
+    "aliases": [
+      "East Pipeline",
+      "East 8-inch Pipeline"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "FAC-WPL",
+    "object_type": "Facility",
+    "canonical_name": "West Pipeline System",
+    "aliases": [
+      "West Pipeline",
+      "West 6-inch Pipeline"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "FAC-GEOT",
+    "object_type": "Facility",
+    "canonical_name": "Gas East Onshore Terminal (GEOT)",
+    "aliases": [
+      "GEOT",
+      "Gas East Onshore Terminal"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "FAC-GWOT",
+    "object_type": "Facility",
+    "canonical_name": "Gas West Onshore Terminal (GWOT)",
+    "aliases": [
+      "GWOT",
+      "Gas West Onshore Terminal"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "confirmed_public"
+  },
+  {
+    "object_id": "PM-001",
+    "object_type": "Activity",
+    "canonical_name": "Letter of Award / Demo Project Start",
+    "aliases": [
+      "PM-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-002",
+    "object_type": "Activity",
+    "canonical_name": "Project Kick-off Meeting",
+    "aliases": [
+      "PM-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-003",
+    "object_type": "Activity",
+    "canonical_name": "Project Execution Plan Preparation",
+    "aliases": [
+      "PM-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-004",
+    "object_type": "Activity",
+    "canonical_name": "Integrated Project Schedule Rev.0",
+    "aliases": [
+      "PM-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-005",
+    "object_type": "Activity",
+    "canonical_name": "Document Control System Setup",
+    "aliases": [
+      "PM-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-006",
+    "object_type": "Activity",
+    "canonical_name": "HSE Plan and Offshore Bridging Documents",
+    "aliases": [
+      "PM-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-007",
+    "object_type": "Activity",
+    "canonical_name": "Project Quality Plan and ITP Framework",
+    "aliases": [
+      "PM-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-008",
+    "object_type": "Activity",
+    "canonical_name": "Procurement and Expediting Plan",
+    "aliases": [
+      "PM-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-009",
+    "object_type": "Activity",
+    "canonical_name": "Marine Assurance and Vessel Approval Plan",
+    "aliases": [
+      "PM-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-010",
+    "object_type": "Activity",
+    "canonical_name": "Baseline Schedule Approval",
+    "aliases": [
+      "PM-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-011",
+    "object_type": "Activity",
+    "canonical_name": "Monthly Progress Reporting Cycle",
+    "aliases": [
+      "PM-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-012",
+    "object_type": "Activity",
+    "canonical_name": "Risk, Interface and Constructability Workshops",
+    "aliases": [
+      "PM-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-013",
+    "object_type": "Activity",
+    "canonical_name": "Final Documentation Index and Handover Dossier",
+    "aliases": [
+      "PM-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "PM-014",
+    "object_type": "Activity",
+    "canonical_name": "Project Close-out Complete",
+    "aliases": [
+      "PM-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-001",
+    "object_type": "Activity",
+    "canonical_name": "Survey Execution Plan",
+    "aliases": [
+      "SUR-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-002",
+    "object_type": "Activity",
+    "canonical_name": "Survey Vessel and Agency Approval",
+    "aliases": [
+      "SUR-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-003",
+    "object_type": "Activity",
+    "canonical_name": "Geophysical Survey Mobilization",
+    "aliases": [
+      "SUR-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-004",
+    "object_type": "Activity",
+    "canonical_name": "Side Scan Sonar Survey - East Route",
+    "aliases": [
+      "SUR-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-005",
+    "object_type": "Activity",
+    "canonical_name": "Multi Beam Echo Sounder Survey - East Route",
+    "aliases": [
+      "SUR-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-006",
+    "object_type": "Activity",
+    "canonical_name": "Sub-bottom Profiler Survey - East Route",
+    "aliases": [
+      "SUR-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-007",
+    "object_type": "Activity",
+    "canonical_name": "Magnetometer Survey - East Route",
+    "aliases": [
+      "SUR-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-008",
+    "object_type": "Activity",
+    "canonical_name": "ROV Confirmation at Obstructions - East",
+    "aliases": [
+      "SUR-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-009",
+    "object_type": "Activity",
+    "canonical_name": "Integrated Geophysical Survey - West Route",
+    "aliases": [
+      "SUR-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-010",
+    "object_type": "Activity",
+    "canonical_name": "Onshore Route Survey - East",
+    "aliases": [
+      "SUR-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-011",
+    "object_type": "Activity",
+    "canonical_name": "Onshore Route Survey - West",
+    "aliases": [
+      "SUR-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-012",
+    "object_type": "Activity",
+    "canonical_name": "Geotechnical Data Verification",
+    "aliases": [
+      "SUR-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-013",
+    "object_type": "Activity",
+    "canonical_name": "Survey Data Processing and Interpretation",
+    "aliases": [
+      "SUR-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "SUR-014",
+    "object_type": "Activity",
+    "canonical_name": "Survey Report Approval",
+    "aliases": [
+      "SUR-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-001",
+    "object_type": "Activity",
+    "canonical_name": "Design Basis Confirmation",
+    "aliases": [
+      "ENG-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-002",
+    "object_type": "Activity",
+    "canonical_name": "FEED Gap Closure and Design Inputs Freeze",
+    "aliases": [
+      "ENG-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-003",
+    "object_type": "Activity",
+    "canonical_name": "East Platform Structural Detailed Design",
+    "aliases": [
+      "ENG-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-004",
+    "object_type": "Activity",
+    "canonical_name": "West Platform Structural Detailed Design",
+    "aliases": [
+      "ENG-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-005",
+    "object_type": "Activity",
+    "canonical_name": "Topsides Process and Mechanical Design",
+    "aliases": [
+      "ENG-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-006",
+    "object_type": "Activity",
+    "canonical_name": "Electrical, Instrument and Telecom Design",
+    "aliases": [
+      "ENG-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-007",
+    "object_type": "Activity",
+    "canonical_name": "East Pipeline Detailed Design",
+    "aliases": [
+      "ENG-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-008",
+    "object_type": "Activity",
+    "canonical_name": "West Pipeline Detailed Design",
+    "aliases": [
+      "ENG-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-009",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Detailed Design",
+    "aliases": [
+      "ENG-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-010",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Detailed Design",
+    "aliases": [
+      "ENG-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-011",
+    "object_type": "Activity",
+    "canonical_name": "Marine Installation Engineering",
+    "aliases": [
+      "ENG-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-012",
+    "object_type": "Activity",
+    "canonical_name": "Loadout and Transportation Engineering",
+    "aliases": [
+      "ENG-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-013",
+    "object_type": "Activity",
+    "canonical_name": "HAZID / ENVID Workshop",
+    "aliases": [
+      "ENG-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-014",
+    "object_type": "Activity",
+    "canonical_name": "HAZOP / SIL Review",
+    "aliases": [
+      "ENG-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-015",
+    "object_type": "Activity",
+    "canonical_name": "AFC Package Release",
+    "aliases": [
+      "ENG-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ENG-016",
+    "object_type": "Activity",
+    "canonical_name": "As-built Design Closeout",
+    "aliases": [
+      "ENG-016"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-001",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket and Pile Material Purchase Order",
+    "aliases": [
+      "DCE-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-002",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket Steel and Pile Material Delivery",
+    "aliases": [
+      "DCE-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-003",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket Fabrication",
+    "aliases": [
+      "DCE-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-004",
+    "object_type": "Activity",
+    "canonical_name": "East Pile Fabrication",
+    "aliases": [
+      "DCE-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-005",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket Loadout Readiness",
+    "aliases": [
+      "DCE-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-006",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Structural Steel Purchase Order",
+    "aliases": [
+      "DCE-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-007",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Structural Fabrication",
+    "aliases": [
+      "DCE-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-008",
+    "object_type": "Activity",
+    "canonical_name": "East WHCP/RTU Package Engineering and Procurement",
+    "aliases": [
+      "DCE-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-009",
+    "object_type": "Activity",
+    "canonical_name": "East Pedestal Crane Package",
+    "aliases": [
+      "DCE-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-010",
+    "object_type": "Activity",
+    "canonical_name": "East Solar Power and Emergency DG Package",
+    "aliases": [
+      "DCE-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-011",
+    "object_type": "Activity",
+    "canonical_name": "East Fire & Gas and Navigation Aids Package",
+    "aliases": [
+      "DCE-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-012",
+    "object_type": "Activity",
+    "canonical_name": "East Process and Utility Skids Fabrication",
+    "aliases": [
+      "DCE-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-013",
+    "object_type": "Activity",
+    "canonical_name": "East Piping and E&I Bulk Procurement",
+    "aliases": [
+      "DCE-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-014",
+    "object_type": "Activity",
+    "canonical_name": "East WHCP/RTU Factory Acceptance Test",
+    "aliases": [
+      "DCE-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-015",
+    "object_type": "Activity",
+    "canonical_name": "East WHCP/RTU Shipment and Yard Delivery",
+    "aliases": [
+      "DCE-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-016",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Assembly, Equipment Setting and Pre-wiring",
+    "aliases": [
+      "DCE-016"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-017",
+    "object_type": "Activity",
+    "canonical_name": "East WHCP/RTU Installation and Integration",
+    "aliases": [
+      "DCE-017"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-018",
+    "object_type": "Activity",
+    "canonical_name": "East Integrated System Test",
+    "aliases": [
+      "DCE-018"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-019",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Mechanical Completion",
+    "aliases": [
+      "DCE-019"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCE-020",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Loadout Readiness",
+    "aliases": [
+      "DCE-020"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-001",
+    "object_type": "Activity",
+    "canonical_name": "West Jacket and Pile Material Purchase Order",
+    "aliases": [
+      "DCW-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-002",
+    "object_type": "Activity",
+    "canonical_name": "West Jacket Steel and Pile Material Delivery",
+    "aliases": [
+      "DCW-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-003",
+    "object_type": "Activity",
+    "canonical_name": "West Tripod Jacket Fabrication",
+    "aliases": [
+      "DCW-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-004",
+    "object_type": "Activity",
+    "canonical_name": "West Skirt Pile Fabrication",
+    "aliases": [
+      "DCW-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-005",
+    "object_type": "Activity",
+    "canonical_name": "West Jacket Loadout Readiness",
+    "aliases": [
+      "DCW-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-006",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Structural Steel Purchase Order",
+    "aliases": [
+      "DCW-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-007",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Structural Fabrication",
+    "aliases": [
+      "DCW-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-008",
+    "object_type": "Activity",
+    "canonical_name": "West WHCP/RTU Package Engineering and Procurement",
+    "aliases": [
+      "DCW-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-009",
+    "object_type": "Activity",
+    "canonical_name": "West Pedestal Crane Package",
+    "aliases": [
+      "DCW-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-010",
+    "object_type": "Activity",
+    "canonical_name": "West Solar Power and Emergency DG Package",
+    "aliases": [
+      "DCW-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-011",
+    "object_type": "Activity",
+    "canonical_name": "West Fire & Gas and Navigation Aids Package",
+    "aliases": [
+      "DCW-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-012",
+    "object_type": "Activity",
+    "canonical_name": "West Process and Utility Skids Fabrication",
+    "aliases": [
+      "DCW-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-013",
+    "object_type": "Activity",
+    "canonical_name": "West Piping and E&I Bulk Procurement",
+    "aliases": [
+      "DCW-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-014",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Assembly and Equipment Setting",
+    "aliases": [
+      "DCW-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-015",
+    "object_type": "Activity",
+    "canonical_name": "West Piping and E&I Completion",
+    "aliases": [
+      "DCW-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-016",
+    "object_type": "Activity",
+    "canonical_name": "West Integrated System Test",
+    "aliases": [
+      "DCW-016"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-017",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Mechanical Completion",
+    "aliases": [
+      "DCW-017"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "DCW-018",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Loadout Readiness",
+    "aliases": [
+      "DCW-018"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-001",
+    "object_type": "Activity",
+    "canonical_name": "East 8-inch Line Pipe Purchase Order",
+    "aliases": [
+      "EPL-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-002",
+    "object_type": "Activity",
+    "canonical_name": "East Line Pipe Manufacture and Delivery",
+    "aliases": [
+      "EPL-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-003",
+    "object_type": "Activity",
+    "canonical_name": "East Coating, Fittings and Valves Procurement",
+    "aliases": [
+      "EPL-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-004",
+    "object_type": "Activity",
+    "canonical_name": "East Route Survey and Design Validation",
+    "aliases": [
+      "EPL-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-005",
+    "object_type": "Activity",
+    "canonical_name": "East Landfall and Shore Approach Preparation",
+    "aliases": [
+      "EPL-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-006",
+    "object_type": "Activity",
+    "canonical_name": "East Welding and Pipelay Spread Mobilization",
+    "aliases": [
+      "EPL-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-007",
+    "object_type": "Activity",
+    "canonical_name": "East Offshore Pipelay",
+    "aliases": [
+      "EPL-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-008",
+    "object_type": "Activity",
+    "canonical_name": "East Shore Pull and Landfall Tie-in",
+    "aliases": [
+      "EPL-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-009",
+    "object_type": "Activity",
+    "canonical_name": "East Trenching and Backfill",
+    "aliases": [
+      "EPL-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-010",
+    "object_type": "Activity",
+    "canonical_name": "East Offshore Hydrotest and Dewatering",
+    "aliases": [
+      "EPL-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-011",
+    "object_type": "Activity",
+    "canonical_name": "East Onshore Pipeline Construction",
+    "aliases": [
+      "EPL-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-012",
+    "object_type": "Activity",
+    "canonical_name": "East Pipeline Tie-in to GEOT",
+    "aliases": [
+      "EPL-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-013",
+    "object_type": "Activity",
+    "canonical_name": "East Pipeline Precommissioning",
+    "aliases": [
+      "EPL-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EPL-014",
+    "object_type": "Activity",
+    "canonical_name": "East Pipeline Ready for Gas-in",
+    "aliases": [
+      "EPL-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-001",
+    "object_type": "Activity",
+    "canonical_name": "West 6-inch Line Pipe Purchase Order",
+    "aliases": [
+      "WPL-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-002",
+    "object_type": "Activity",
+    "canonical_name": "West Line Pipe Manufacture and Delivery",
+    "aliases": [
+      "WPL-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-003",
+    "object_type": "Activity",
+    "canonical_name": "West Coating, Fittings and Valves Procurement",
+    "aliases": [
+      "WPL-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-004",
+    "object_type": "Activity",
+    "canonical_name": "West Route Survey and Design Validation",
+    "aliases": [
+      "WPL-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-005",
+    "object_type": "Activity",
+    "canonical_name": "West Landfall and Shore Approach Preparation",
+    "aliases": [
+      "WPL-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-006",
+    "object_type": "Activity",
+    "canonical_name": "West Welding and Pipelay Spread Mobilization",
+    "aliases": [
+      "WPL-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-007",
+    "object_type": "Activity",
+    "canonical_name": "West Offshore Pipelay",
+    "aliases": [
+      "WPL-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-008",
+    "object_type": "Activity",
+    "canonical_name": "West Shore Pull and Landfall Tie-in",
+    "aliases": [
+      "WPL-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-009",
+    "object_type": "Activity",
+    "canonical_name": "West Trenching and Backfill",
+    "aliases": [
+      "WPL-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-010",
+    "object_type": "Activity",
+    "canonical_name": "West Offshore Hydrotest and Dewatering",
+    "aliases": [
+      "WPL-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-011",
+    "object_type": "Activity",
+    "canonical_name": "West Onshore Pipeline Construction and GWOT Tie-in",
+    "aliases": [
+      "WPL-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-012",
+    "object_type": "Activity",
+    "canonical_name": "West Pipeline Precommissioning",
+    "aliases": [
+      "WPL-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "WPL-013",
+    "object_type": "Activity",
+    "canonical_name": "West Pipeline Ready for Gas-in",
+    "aliases": [
+      "WPL-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-001",
+    "object_type": "Activity",
+    "canonical_name": "Onshore Sites Access and Handover",
+    "aliases": [
+      "ON-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-002",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Civil and Layout IFC Design",
+    "aliases": [
+      "ON-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-003",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Earthworks and Foundations",
+    "aliases": [
+      "ON-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-004",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Separator and Dehydration Package",
+    "aliases": [
+      "ON-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-005",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Metering, Flare and Firewater Packages",
+    "aliases": [
+      "ON-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-006",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Structural, Mechanical and Piping Erection",
+    "aliases": [
+      "ON-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-007",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Electrical, Instrument and Telecom Installation",
+    "aliases": [
+      "ON-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-008",
+    "object_type": "Activity",
+    "canonical_name": "GEOT Mechanical Completion",
+    "aliases": [
+      "ON-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-009",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Civil and Layout IFC Design",
+    "aliases": [
+      "ON-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-010",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Earthworks and Foundations",
+    "aliases": [
+      "ON-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-011",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Separator and Dehydration Package",
+    "aliases": [
+      "ON-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-012",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Metering, Flare and Firewater Packages",
+    "aliases": [
+      "ON-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-013",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Structural, Mechanical and Piping Erection",
+    "aliases": [
+      "ON-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-014",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Electrical, Instrument and Telecom Installation",
+    "aliases": [
+      "ON-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-015",
+    "object_type": "Activity",
+    "canonical_name": "GWOT Mechanical Completion",
+    "aliases": [
+      "ON-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-016",
+    "object_type": "Activity",
+    "canonical_name": "Integrated SCADA and Telecom Configuration",
+    "aliases": [
+      "ON-016"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-017",
+    "object_type": "Activity",
+    "canonical_name": "Onshore Terminals Precommissioning",
+    "aliases": [
+      "ON-017"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "ON-018",
+    "object_type": "Activity",
+    "canonical_name": "GEOT and GWOT Ready for Hydrocarbon Introduction",
+    "aliases": [
+      "ON-018"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-001",
+    "object_type": "Activity",
+    "canonical_name": "Marine Spread Strategy and Market Survey",
+    "aliases": [
+      "MAR-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-002",
+    "object_type": "Activity",
+    "canonical_name": "Campaign 1 Installation Barge and AHTS Contracts",
+    "aliases": [
+      "MAR-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-003",
+    "object_type": "Activity",
+    "canonical_name": "Campaign 1 Marine Spread Mobilization and Audit",
+    "aliases": [
+      "MAR-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-004",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket Loadout and Transportation",
+    "aliases": [
+      "MAR-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-005",
+    "object_type": "Activity",
+    "canonical_name": "East Jacket Installation",
+    "aliases": [
+      "MAR-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-006",
+    "object_type": "Activity",
+    "canonical_name": "West Jacket Loadout, Transportation and Installation",
+    "aliases": [
+      "MAR-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-007",
+    "object_type": "Activity",
+    "canonical_name": "East and West Jackets Installed",
+    "aliases": [
+      "MAR-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-008",
+    "object_type": "Activity",
+    "canonical_name": "Installed Jackets Preservation and Readiness",
+    "aliases": [
+      "MAR-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-009",
+    "object_type": "Activity",
+    "canonical_name": "Campaign 2 Marine Spread Readiness Review",
+    "aliases": [
+      "MAR-009"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-010",
+    "object_type": "Activity",
+    "canonical_name": "Campaign 2 Mobilization, Audit and Set-up",
+    "aliases": [
+      "MAR-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-011",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Loadout and Transportation",
+    "aliases": [
+      "MAR-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-012",
+    "object_type": "Activity",
+    "canonical_name": "East Topsides Installation",
+    "aliases": [
+      "MAR-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-013",
+    "object_type": "Activity",
+    "canonical_name": "West Topsides Loadout, Transportation and Installation",
+    "aliases": [
+      "MAR-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-014",
+    "object_type": "Activity",
+    "canonical_name": "East and West Topsides Installed",
+    "aliases": [
+      "MAR-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAR-015",
+    "object_type": "Activity",
+    "canonical_name": "Campaign 2 Marine Spread Demobilization",
+    "aliases": [
+      "MAR-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-001",
+    "object_type": "Activity",
+    "canonical_name": "East Offshore Hook-up",
+    "aliases": [
+      "COM-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-002",
+    "object_type": "Activity",
+    "canonical_name": "West Offshore Hook-up",
+    "aliases": [
+      "COM-002"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-003",
+    "object_type": "Activity",
+    "canonical_name": "East Integrated Precommissioning",
+    "aliases": [
+      "COM-003"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-004",
+    "object_type": "Activity",
+    "canonical_name": "West Integrated Precommissioning",
+    "aliases": [
+      "COM-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-005",
+    "object_type": "Activity",
+    "canonical_name": "East Gas-in and Start-up",
+    "aliases": [
+      "COM-005"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-006",
+    "object_type": "Activity",
+    "canonical_name": "West Gas-in and Start-up",
+    "aliases": [
+      "COM-006"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-007",
+    "object_type": "Activity",
+    "canonical_name": "Integrated Performance Guarantee Test Run",
+    "aliases": [
+      "COM-007"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "COM-008",
+    "object_type": "Activity",
+    "canonical_name": "Start-up and PGTR Complete",
+    "aliases": [
+      "COM-008"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-JKT",
+    "object_type": "Material",
+    "canonical_name": "East jacket structural steel and piles",
+    "aliases": [
+      "MAT-DCE-JKT"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-TOP",
+    "object_type": "Material",
+    "canonical_name": "East topsides structural steel",
+    "aliases": [
+      "MAT-DCE-TOP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-WHCP",
+    "object_type": "Material",
+    "canonical_name": "East WHCP/RTU package",
+    "aliases": [
+      "MAT-DCE-WHCP",
+      "East WHCP",
+      "East RTU",
+      "WHCP/RTU",
+      "Wellhead Control Panel",
+      "Remote Terminal Unit"
+    ],
+    "data_class": "SYNTHETIC-TEST",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-CRN",
+    "object_type": "Material",
+    "canonical_name": "East pedestal crane package",
+    "aliases": [
+      "MAT-DCE-CRN"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-PWR",
+    "object_type": "Material",
+    "canonical_name": "East solar power and emergency DG package",
+    "aliases": [
+      "MAT-DCE-PWR"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-FGN",
+    "object_type": "Material",
+    "canonical_name": "East fire & gas and navigation aids",
+    "aliases": [
+      "MAT-DCE-FGN"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-SKD",
+    "object_type": "Material",
+    "canonical_name": "East process and utility skids",
+    "aliases": [
+      "MAT-DCE-SKD"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCE-BULK",
+    "object_type": "Material",
+    "canonical_name": "East piping and E&I bulk materials",
+    "aliases": [
+      "MAT-DCE-BULK"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-JKT",
+    "object_type": "Material",
+    "canonical_name": "West tripod jacket steel and skirt piles",
+    "aliases": [
+      "MAT-DCW-JKT"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-TOP",
+    "object_type": "Material",
+    "canonical_name": "West topsides structural steel",
+    "aliases": [
+      "MAT-DCW-TOP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-WHCP",
+    "object_type": "Material",
+    "canonical_name": "West WHCP/RTU package",
+    "aliases": [
+      "MAT-DCW-WHCP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-CRN",
+    "object_type": "Material",
+    "canonical_name": "West pedestal crane package",
+    "aliases": [
+      "MAT-DCW-CRN"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-PWR",
+    "object_type": "Material",
+    "canonical_name": "West solar power and emergency DG package",
+    "aliases": [
+      "MAT-DCW-PWR"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-FGN",
+    "object_type": "Material",
+    "canonical_name": "West fire & gas and navigation aids",
+    "aliases": [
+      "MAT-DCW-FGN"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-DCW-SKD",
+    "object_type": "Material",
+    "canonical_name": "West process and utility skids",
+    "aliases": [
+      "MAT-DCW-SKD"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-EPL-LP",
+    "object_type": "Material",
+    "canonical_name": "East 8-inch line pipe",
+    "aliases": [
+      "MAT-EPL-LP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-EPL-FIT",
+    "object_type": "Material",
+    "canonical_name": "East pipeline fittings, valves and coating",
+    "aliases": [
+      "MAT-EPL-FIT"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-WPL-LP",
+    "object_type": "Material",
+    "canonical_name": "West 6-inch line pipe",
+    "aliases": [
+      "MAT-WPL-LP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-WPL-FIT",
+    "object_type": "Material",
+    "canonical_name": "West pipeline fittings, valves and coating",
+    "aliases": [
+      "MAT-WPL-FIT"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-GEOT-SEP",
+    "object_type": "Material",
+    "canonical_name": "GEOT separator and dehydration package",
+    "aliases": [
+      "MAT-GEOT-SEP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-GEOT-U",
+    "object_type": "Material",
+    "canonical_name": "GEOT metering, flare and firewater packages",
+    "aliases": [
+      "MAT-GEOT-U"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-GWOT-SEP",
+    "object_type": "Material",
+    "canonical_name": "GWOT separator and dehydration package",
+    "aliases": [
+      "MAT-GWOT-SEP"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-GWOT-U",
+    "object_type": "Material",
+    "canonical_name": "GWOT metering, flare and firewater packages",
+    "aliases": [
+      "MAT-GWOT-U"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-SCADA",
+    "object_type": "Material",
+    "canonical_name": "Integrated SCADA and telecom hardware",
+    "aliases": [
+      "MAT-SCADA"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MAT-SPARES",
+    "object_type": "Material",
+    "canonical_name": "Commissioning and operating spares",
+    "aliases": [
+      "MAT-SPARES"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-HLV-01",
+    "object_type": "Vessel",
+    "canonical_name": "Heavy Lift / Derrick Barge",
+    "aliases": [
+      "VES-HLV-01",
+      "HLV",
+      "Heavy Lift Vessel",
+      "Derrick Barge",
+      "Heavy Lift / Derrick Barge"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-HUB-01",
+    "object_type": "Vessel",
+    "canonical_name": "Hook-up and Accommodation Barge",
+    "aliases": [
+      "VES-HUB-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-PLB-01",
+    "object_type": "Vessel",
+    "canonical_name": "Shallow-water Pipelay Barge",
+    "aliases": [
+      "VES-PLB-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-SUR-01",
+    "object_type": "Vessel",
+    "canonical_name": "Geophysical Survey Vessel",
+    "aliases": [
+      "VES-SUR-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-DSV-01",
+    "object_type": "Vessel",
+    "canonical_name": "Diving / ROV Support Vessel",
+    "aliases": [
+      "VES-DSV-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-AHTS-01",
+    "object_type": "Vessel",
+    "canonical_name": "AHTS No. 1",
+    "aliases": [
+      "VES-AHTS-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-AHTS-02",
+    "object_type": "Vessel",
+    "canonical_name": "AHTS No. 2",
+    "aliases": [
+      "VES-AHTS-02"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-SUP-01",
+    "object_type": "Vessel",
+    "canonical_name": "Offshore Supply Vessel",
+    "aliases": [
+      "VES-SUP-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-CGB-01",
+    "object_type": "Vessel",
+    "canonical_name": "Cargo / Transportation Barge",
+    "aliases": [
+      "VES-CGB-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "VES-STB-01",
+    "object_type": "Vessel",
+    "canonical_name": "Standby and Rescue Craft",
+    "aliases": [
+      "VES-STB-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-PH-01",
+    "object_type": "Equipment",
+    "canonical_name": "Offshore pile hammer spread",
+    "aliases": [
+      "EQ-PH-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-CR-01",
+    "object_type": "Equipment",
+    "canonical_name": "Fabrication-yard crawler crane",
+    "aliases": [
+      "EQ-CR-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-WLD-01",
+    "object_type": "Equipment",
+    "canonical_name": "Automatic pipeline welding spread",
+    "aliases": [
+      "EQ-WLD-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-HYD-01",
+    "object_type": "Equipment",
+    "canonical_name": "Hydrotest and dewatering spread",
+    "aliases": [
+      "EQ-HYD-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-TRN-01",
+    "object_type": "Equipment",
+    "canonical_name": "Trenching and backfill spread",
+    "aliases": [
+      "EQ-TRN-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-ROV-01",
+    "object_type": "Equipment",
+    "canonical_name": "Work-class ROV",
+    "aliases": [
+      "EQ-ROV-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-SSS-01",
+    "object_type": "Equipment",
+    "canonical_name": "Side Scan Sonar",
+    "aliases": [
+      "EQ-SSS-01"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-MBES-01",
+    "object_type": "Equipment",
+    "canonical_name": "Multi Beam Echo Sounder",
+    "aliases": [
+      "EQ-MBES-01"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-SBP-01",
+    "object_type": "Equipment",
+    "canonical_name": "Sub-bottom Profiler",
+    "aliases": [
+      "EQ-SBP-01"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-MAG-01",
+    "object_type": "Equipment",
+    "canonical_name": "Marine magnetometer",
+    "aliases": [
+      "EQ-MAG-01"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-COM-01",
+    "object_type": "Equipment",
+    "canonical_name": "Temporary air/nitrogen commissioning package",
+    "aliases": [
+      "EQ-COM-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "EQ-GEN-01",
+    "object_type": "Equipment",
+    "canonical_name": "Temporary power-generation package",
+    "aliases": [
+      "EQ-GEN-01"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MS-001",
+    "object_type": "Milestone",
+    "canonical_name": "Demo LOA / Project Start",
+    "aliases": [
+      "MS-001",
+      "PM-001"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "README"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MS-002",
+    "object_type": "Milestone",
+    "canonical_name": "East and West Jackets Installed",
+    "aliases": [
+      "MS-002",
+      "MAR-007"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MS-003",
+    "object_type": "Milestone",
+    "canonical_name": "East and West Topsides Installed",
+    "aliases": [
+      "MS-003",
+      "MAR-014"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MS-004",
+    "object_type": "Milestone",
+    "canonical_name": "Start-up and PGTR Complete",
+    "aliases": [
+      "MS-004",
+      "COM-008",
+      "PGTR",
+      "Performance Guarantee Test Run",
+      "Startup/PGTR"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "MS-005",
+    "object_type": "Milestone",
+    "canonical_name": "Project Close-out Complete",
+    "aliases": [
+      "MS-005",
+      "PM-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [
+      "Reconstructed baseline"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-001",
+    "object_type": "Constraint",
+    "canonical_name": "Planning package to be submitted within 45 days of NOA.",
+    "aliases": [
+      "CON-001"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-002",
+    "object_type": "Constraint",
+    "canonical_name": "Milestone WBS shall be the first WBS in the project schedule.",
+    "aliases": [
+      "CON-002"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-003",
+    "object_type": "Constraint",
+    "canonical_name": "Approved planning chart forms the project baseline.",
+    "aliases": [
+      "CON-003"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-004",
+    "object_type": "Constraint",
+    "canonical_name": "Baseline shall not be changed without Company consent.",
+    "aliases": [
+      "CON-004"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-005",
+    "object_type": "Constraint",
+    "canonical_name": "Monthly progress report compares original plan, current status and milestone variances.",
+    "aliases": [
+      "CON-005"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-006",
+    "object_type": "Constraint",
+    "canonical_name": "Monthly report includes critical-path changes, reasons and remedial actions.",
+    "aliases": [
+      "CON-006"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-007",
+    "object_type": "Constraint",
+    "canonical_name": "A one-month look-ahead plan is required.",
+    "aliases": [
+      "CON-007"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-008",
+    "object_type": "Constraint",
+    "canonical_name": "Pre-engineering survey uses SSS, MBES, SBP and magnetometer.",
+    "aliases": [
+      "CON-008"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-009",
+    "object_type": "Constraint",
+    "canonical_name": "ROV verification is used where access is constrained or obstructions require confirmation.",
+    "aliases": [
+      "CON-009"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-010",
+    "object_type": "Constraint",
+    "canonical_name": "Offshore construction vessels and marine spread require Company approval.",
+    "aliases": [
+      "CON-010"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-011",
+    "object_type": "Constraint",
+    "canonical_name": "Anchor patterns and mooring analysis require approval before offshore operation.",
+    "aliases": [
+      "CON-011"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-012",
+    "object_type": "Constraint",
+    "canonical_name": "Hook-up barge anchor wire minimum length is 1000 m.",
+    "aliases": [
+      "CON-012"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-013",
+    "object_type": "Constraint",
+    "canonical_name": "Maintain at least 10 m clear gap between subsea installation and anchor wire.",
+    "aliases": [
+      "CON-013"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-014",
+    "object_type": "Constraint",
+    "canonical_name": "If marine spread is inadequate, additional vessels/resources must be deployed.",
+    "aliases": [
+      "CON-014"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-015",
+    "object_type": "Constraint",
+    "canonical_name": "Project vessels shall not demobilize without approval.",
+    "aliases": [
+      "CON-015"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-016",
+    "object_type": "Constraint",
+    "canonical_name": "Vessel audit/inspection is required before deployment.",
+    "aliases": [
+      "CON-016"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-017",
+    "object_type": "Constraint",
+    "canonical_name": "Marine operations must remain within approved weather limits.",
+    "aliases": [
+      "CON-017"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-018",
+    "object_type": "Constraint",
+    "canonical_name": "Marine activities shall account for interference with drilling and other offshore operations.",
+    "aliases": [
+      "CON-018"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-019",
+    "object_type": "Constraint",
+    "canonical_name": "East and West jacket installation within 8 months from LOA.",
+    "aliases": [
+      "CON-019"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-020",
+    "object_type": "Constraint",
+    "canonical_name": "East and West topside installation within 18 months from LOA.",
+    "aliases": [
+      "CON-020"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-021",
+    "object_type": "Constraint",
+    "canonical_name": "Startup and PGTR within 20 months from LOA.",
+    "aliases": [
+      "CON-021"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-022",
+    "object_type": "Constraint",
+    "canonical_name": "Only the two-installation-campaign option is retained; single-campaign Option 2 is deleted.",
+    "aliases": [
+      "CON-022"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-023",
+    "object_type": "Constraint",
+    "canonical_name": "West wellhead platform configuration is a tripod similar to the East platform.",
+    "aliases": [
+      "CON-023"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-024",
+    "object_type": "Constraint",
+    "canonical_name": "Platform design life is 15 years.",
+    "aliases": [
+      "CON-024"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-025",
+    "object_type": "Constraint",
+    "canonical_name": "Transportation barges, supply vessels, survey vessels, diving, ROV, trenching and hydrotest support require approval.",
+    "aliases": [
+      "CON-025"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-026",
+    "object_type": "Constraint",
+    "canonical_name": "Demo baseline uses a continuous 7-day calendar; actual contractor calendars are not public.",
+    "aliases": [
+      "CON-026"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-027",
+    "object_type": "Constraint",
+    "canonical_name": "Activities completed before the data date are frozen.",
+    "aliases": [
+      "CON-027"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-028",
+    "object_type": "Constraint",
+    "canonical_name": "The demo assumes one primary pipelay barge.",
+    "aliases": [
+      "CON-028"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-029",
+    "object_type": "Constraint",
+    "canonical_name": "The demo assumes a protected Campaign 2 heavy-lift window beginning 2026-05-16.",
+    "aliases": [
+      "CON-029"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "CON-030",
+    "object_type": "Constraint",
+    "canonical_name": "SYNTHETIC-TEST events must never be represented as actual Oil India events.",
+    "aliases": [
+      "CON-030"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-001",
+    "object_type": "Risk",
+    "canonical_name": "East WHCP/RTU delivery delay",
+    "aliases": [
+      "RSK-001"
+    ],
+    "data_class": "SYNTHETIC-TEST",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-002",
+    "object_type": "Risk",
+    "canonical_name": "Campaign 2 HLV late arrival",
+    "aliases": [
+      "RSK-002"
+    ],
+    "data_class": "SYNTHETIC-TEST",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-003",
+    "object_type": "Risk",
+    "canonical_name": "Cyclonic weather stand-down",
+    "aliases": [
+      "RSK-003"
+    ],
+    "data_class": "SYNTHETIC-TEST",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-004",
+    "object_type": "Risk",
+    "canonical_name": "Pipelay spread conflict",
+    "aliases": [
+      "RSK-004"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-005",
+    "object_type": "Risk",
+    "canonical_name": "Survey obstruction requires route realignment",
+    "aliases": [
+      "RSK-005"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-006",
+    "object_type": "Risk",
+    "canonical_name": "Unapproved vessel demobilization",
+    "aliases": [
+      "RSK-006"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-007",
+    "object_type": "Risk",
+    "canonical_name": "Marine spread capacity inadequate",
+    "aliases": [
+      "RSK-007"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-008",
+    "object_type": "Risk",
+    "canonical_name": "Anchor-wire interference",
+    "aliases": [
+      "RSK-008"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-009",
+    "object_type": "Risk",
+    "canonical_name": "SIMOPS conflict with drilling",
+    "aliases": [
+      "RSK-009"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-010",
+    "object_type": "Risk",
+    "canonical_name": "Late GEOT/GWOT integration",
+    "aliases": [
+      "RSK-010"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-011",
+    "object_type": "Risk",
+    "canonical_name": "Line-pipe coating repair volume",
+    "aliases": [
+      "RSK-011"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-012",
+    "object_type": "Risk",
+    "canonical_name": "Vendor-document approval turnaround",
+    "aliases": [
+      "RSK-012"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-013",
+    "object_type": "Risk",
+    "canonical_name": "Fabrication-yard crane congestion",
+    "aliases": [
+      "RSK-013"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-014",
+    "object_type": "Risk",
+    "canonical_name": "Late landfall approval",
+    "aliases": [
+      "RSK-014"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-015",
+    "object_type": "Risk",
+    "canonical_name": "Hydrotest failure and repair",
+    "aliases": [
+      "RSK-015"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-016",
+    "object_type": "Risk",
+    "canonical_name": "SCADA protocol mismatch",
+    "aliases": [
+      "RSK-016"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-017",
+    "object_type": "Risk",
+    "canonical_name": "Mechanical-completion punch backlog",
+    "aliases": [
+      "RSK-017"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-018",
+    "object_type": "Risk",
+    "canonical_name": "Insufficient commissioning spares",
+    "aliases": [
+      "RSK-018"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-019",
+    "object_type": "Risk",
+    "canonical_name": "Baseline changed without approval",
+    "aliases": [
+      "RSK-019"
+    ],
+    "data_class": "PUBLIC-FACT",
+    "source_ids": [],
+    "status": "candidate"
+  },
+  {
+    "object_id": "RSK-020",
+    "object_type": "Risk",
+    "canonical_name": "Synthetic data represented as actual history",
+    "aliases": [
+      "RSK-020"
+    ],
+    "data_class": "DERIVED",
+    "source_ids": [],
+    "status": "candidate"
+  }
+]

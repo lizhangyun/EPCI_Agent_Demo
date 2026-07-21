@@ -1,0 +1,639 @@
+[
+  {
+    "fact_id": "PF-001",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Project",
+    "value": "KG/OSDSF/GSKW/2018 block area is approximately 93.91 km².",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "source_location": "Project brief p1; Pre-tender p1",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-002",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Project",
+    "value": "Oil India Limited is the 100% operator.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-001",
+      "SRC-003"
+    ],
+    "source_location": "Project brief p1; Pre-tender p1",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-003",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Environment",
+    "value": "The project is a shallow-water development, approximately 5–15 m water depth.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender p1",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-004",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Facilities",
+    "value": "The development includes East platform DCE-1 and West platform DCW-2.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender scope",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-005",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Facilities",
+    "value": "The development includes GEOT and GWOT onshore receiving terminals.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender scope",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-006",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Pipeline",
+    "value": "East system includes about 6.5 km of 8-inch subsea pipeline and about 2.5 km onshore pipeline.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender scope",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-007",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Pipeline",
+    "value": "West system includes about 3.5 km of 6-inch subsea pipeline and about 2.5 km onshore pipeline.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender scope",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-008",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Platform",
+    "value": "DCE-1 public reference includes 15-year design life, about 10 m water depth, 4 slots plus 2 clamp-on slots and an integrated helideck.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-003"
+    ],
+    "source_location": "Pre-tender pp3–4",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-009",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Platform",
+    "value": "DCW-2 was revised from monopod to tripod by Amendment No. 6.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-010",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "Jacket installation is required within 8 months from LOA.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6 milestone table",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-011",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "Topside installation is required within 18 months from LOA.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6 milestone table",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-012",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "Startup/PGTR is required within 20 months from LOA.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6 milestone table",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-013",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Execution Strategy",
+    "value": "The single-installation-campaign option was deleted; two installation campaigns remain.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-014",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Planning",
+    "value": "The planning package is required within 45 days of NOA.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender planning requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-015",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Planning",
+    "value": "The approved chart forms the project baseline and cannot be changed without Company consent.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender planning requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-016",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Reporting",
+    "value": "Monthly reporting compares original plan, current status and milestone variance, and explains critical-path changes and remedial action.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender reporting requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-017",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Reporting",
+    "value": "A one-month look-ahead plan is required.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender reporting requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-018",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Survey",
+    "value": "Pre-engineering survey methods include SSS, MBES, SBP and magnetometer.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender survey scope",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-019",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Marine",
+    "value": "Offshore vessels and the marine spread require approval and audit before deployment.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender marine requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-020",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Marine",
+    "value": "Anchor patterns and mooring analysis require approval.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender marine requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-021",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Marine",
+    "value": "A 10 m clear gap is required between subsea installation and anchor wire.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender marine requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-022",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Marine",
+    "value": "Hook-up barge anchor wire minimum length is 1000 m.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender marine requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-023",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Marine",
+    "value": "Vessels cannot demobilize without approval.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender marine requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-024",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Resource",
+    "value": "If the marine spread is inadequate, additional resources must be deployed.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-004"
+    ],
+    "source_location": "Core tender resource requirements",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "PF-025",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Subcontracting",
+    "value": "Amendment 6 lists support categories such as transportation barges, supply vessels, survey vessels, diving, ROV, trenching and hydrotesting.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "confirmed_public",
+    "evidence_level": "E1",
+    "source_ids": [
+      "SRC-008"
+    ],
+    "source_location": "Amendment 6 subcontracting section",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "fact_id": "DA-001",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Date Anchor",
+    "value": "Demo LOA is set to 2025-01-06.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-002",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Schedule",
+    "value": "A 150-activity integrated EPCI network is reconstructed.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-003",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Calendar",
+    "value": "Marine work uses a 7-day continuous demo calendar.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-004",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Calendar",
+    "value": "Fabrication work uses a 7D-10H demo calendar.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-005",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Resource",
+    "value": "One primary heavy-lift/derrick barge supports each installation campaign.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-006",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Resource",
+    "value": "One primary pipelay barge serves both pipeline campaigns.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-007",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Window",
+    "value": "Campaign 2 protected HLV window begins 2026-05-16.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-008",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "Jackets installed baseline is 2025-08-22.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-009",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "Topsides installed baseline is 2026-06-17.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-010",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Milestone",
+    "value": "PGTR complete baseline is 2026-08-31.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-011",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Procurement",
+    "value": "Twenty-five material/equipment packages and their dates are reconstructed.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-012",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Resource",
+    "value": "Ten vessel resources and twelve equipment resources are reconstructed.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-013",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Schedule Logic",
+    "value": "Activity relationships and total-float values are test-model values.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-014",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Governance",
+    "value": "Completed activities before the synthetic data date are frozen.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "DA-015",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Facilities",
+    "value": "Public facility descriptions are decomposed into procurement and construction packages.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "candidate",
+    "evidence_level": "E3",
+    "source_ids": [],
+    "source_location": "Demo reconstruction register",
+    "data_class": "DERIVED"
+  },
+  {
+    "fact_id": "ST-001",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Synthetic Event",
+    "value": "Data Date 2026-04-30 and current-progress status.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "test_only",
+    "evidence_level": "E4",
+    "source_ids": [],
+    "source_location": "Synthetic test register",
+    "data_class": "SYNTHETIC-TEST"
+  },
+  {
+    "fact_id": "ST-002",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Synthetic Event",
+    "value": "East WHCP/RTU availability changes to 2026-05-10.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "test_only",
+    "evidence_level": "E4",
+    "source_ids": [],
+    "source_location": "Synthetic test register",
+    "data_class": "SYNTHETIC-TEST"
+  },
+  {
+    "fact_id": "ST-003",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Synthetic Event",
+    "value": "Heavy-lift vessel arrives 14 days late.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "test_only",
+    "evidence_level": "E4",
+    "source_ids": [],
+    "source_location": "Synthetic test register",
+    "data_class": "SYNTHETIC-TEST"
+  },
+  {
+    "fact_id": "ST-004",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Synthetic Event",
+    "value": "Cyclone stand-down from 2026-06-12 to 2026-06-21.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "test_only",
+    "evidence_level": "E4",
+    "source_ids": [],
+    "source_location": "Synthetic test register",
+    "data_class": "SYNTHETIC-TEST"
+  },
+  {
+    "fact_id": "ST-005",
+    "subject_id": "PROJECT-OIL-GSKW",
+    "predicate": "Synthetic Event",
+    "value": "Recommended accelerated E&I, SAT, marine and commissioning recovery actions.",
+    "value_type": "text",
+    "effective_date": "",
+    "status": "test_only",
+    "evidence_level": "E4",
+    "source_ids": [],
+    "source_location": "Synthetic test register",
+    "data_class": "SYNTHETIC-TEST"
+  }
+]

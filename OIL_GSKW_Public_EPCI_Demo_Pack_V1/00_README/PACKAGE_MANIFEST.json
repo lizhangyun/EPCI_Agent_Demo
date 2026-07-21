@@ -1,0 +1,647 @@
+{
+  "package_name": "OIL_GSKW_Public_EPCI_Demo_Pack_V1",
+  "display_name": "Oil India GSKW 公开信息重构版海工 EPCI Demo 资料包 V1",
+  "version": "V1",
+  "generated_at": "2026-07-20T14:49:19",
+  "manifest_scope": "All files in package except PACKAGE_MANIFEST.json itself and the external ZIP.",
+  "public_project_base": "Oil India KG/OSDSF/GSKW/2018",
+  "data_classes": {
+    "PUBLIC-FACT": "Official public facts and rules with source IDs.",
+    "DERIVED": "Reconstructed model data; not actual execution data.",
+    "SYNTHETIC-TEST": "Artificial progress, change and recovery data for testing."
+  },
+  "inventory": {
+    "official_source_entries": 11,
+    "wbs_workstreams": 10,
+    "activities": 150,
+    "facilities": 6,
+    "materials_packages": 25,
+    "vessels": 10,
+    "equipment_resources": 12,
+    "constraints": 30,
+    "risks": 20,
+    "change_scenarios": 4,
+    "knowledge_objects": 269,
+    "knowledge_relations": 431
+  },
+  "file_count_excluding_manifest_json": 75,
+  "total_bytes_excluding_manifest_json": 700481,
+  "extension_counts": {
+    "html": 1,
+    "json": 8,
+    "md": 26,
+    "url": 11,
+    "xlsx": 29
+  },
+  "official_original_handling": "Official URL shortcuts and source index are included; PDFs are not mirrored locally.",
+  "validation": {
+    "xlsx_checked": 29,
+    "xlsx_invalid": 0,
+    "json_checked_before_manifest": 8,
+    "json_invalid_before_manifest": 0,
+    "required_artifacts_missing": 0,
+    "zero_byte_files": 0
+  },
+  "files": [
+    {
+      "path": "00_README/AGENT_RUNBOOK_完整测试流程.md",
+      "size_bytes": 687,
+      "sha256": "f1b307cb997dd389e54526920dec6dd21b2d1c02aae93ae83ccaf58aa00f6626",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "00_README/DATA_BOUNDARY_数据边界.md",
+      "size_bytes": 642,
+      "sha256": "2be3758b329469b9cd9e74c791d36cbf9d81d4749d12ab84e997f906f79ff9fb",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "00_README/DATA_CLASS_REGISTER.xlsx",
+      "size_bytes": 12346,
+      "sha256": "e5ff9235f53ce453d8fcbb050302db09f6e3b07d5b23942354548d9569495113",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "00_README/PACKAGE_MANIFEST.md",
+      "size_bytes": 1384,
+      "sha256": "54caa2d6a61d12efce67cd6e5d169abcb83bdede05c678e6295d0867ede4f441",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "00_README/README_项目说明.md",
+      "size_bytes": 1769,
+      "sha256": "1a5908df3b1bcab2dc93bed767dacd32a84eb516364611030a709eb7719446af",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "00_README/SOURCE_INDEX_公开来源索引.xlsx",
+      "size_bytes": 7163,
+      "sha256": "17535e1b5b147c48731f913e0aaa4fb45974cbf733c333dcf8afa402b46275d4",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "00_README/VALIDATION_REPORT.md",
+      "size_bytes": 1256,
+      "sha256": "4f61ee1a1fead4a918aef34a5cbce0331373a1501c461bc5893feebf9d77a8fd",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "00_README/WORKBUDDY_CONFIG/SKILL_DISPATCH_PROMPT.md",
+      "size_bytes": 589,
+      "sha256": "cd101eaf1a374be335ff678a43e3201fcf5508e9e454df2d9bbceb32968dd224",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "00_README/WORKBUDDY_CONFIG/WORKBUDDY_AGENT_START_PROMPT.md",
+      "size_bytes": 1449,
+      "sha256": "9425a7ed26f034ba7bdd895c6a47173578b751d7ee0b4b9aeda0ede6a769e657",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "00_README/WORKBUDDY_CONFIG/海工EPCI项目知识库沉淀检索与增量解析Skill.md",
+      "size_bytes": 25821,
+      "sha256": "413c66fe124f7091a46a8e97372da61d1f079f419cc4fdbb86b979c785c3ee8a",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "00_README/WORKBUDDY_CONFIG/海工EPCI项目资料治理与定向投喂Skill.md",
+      "size_bytes": 21407,
+      "sha256": "c1018b0a1ee7f0da8f2d79a73179c3fb9dfe192d0b37b382d7a5f16b7715be72",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/DOWNLOAD_PUBLIC_SOURCES.html",
+      "size_bytes": 3062,
+      "sha256": "2a1ead3ef268864b2e6c4e056ea01648adc26e0a086c0140fc131880322a953b",
+      "format": "html",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/PUBLIC_SOURCE_SUMMARY.md",
+      "size_bytes": 3298,
+      "sha256": "ab5734fbec33af41e74a7ffc8e39ae0100d23e1e5ea9558515882b7abf452de5",
+      "format": "md",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-001_Brief_Summary_of_the_Block_KG_OSDSF_GSKW_2018.url",
+      "size_bytes": 143,
+      "sha256": "d5f77d44d9ec92dba6096cdd7873050f4a13db8d31dac2bc2f696bf8ac78601c",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-002_EOI_for_Project_Management_Consultancy_for_KG_OSDSF_GSKW_2018.url",
+      "size_bytes": 92,
+      "sha256": "763ef63e4f82c654b4e7b8d6b752199040b39794eb742fb8c7216a08f72df30c",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-003_Pre-Tender_Conference_Invitation_OIL_KGB_DSF-II_DEV-002_2022.url",
+      "size_bytes": 105,
+      "sha256": "b3f6eb221007dd7408d1e73dfbdef7c6a750e312f3bfe6e095cfb18e31085f99",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-004_Tender_CEG2786P23_-_LSTK_EPCI_Offshore_Platforms_Pipelines_and_Facilities.url",
+      "size_bytes": 91,
+      "sha256": "63e1945e7eb611d2690840d618d06d1bc36ffb917418f6f401ba12e49e4519ce",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-005_Amendment_No._1_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "f76d62b07838603b75bbf8691518366a680d491d53805acea6ae811f401350a7",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-006_Amendment_No._2_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "1dae39d209f03c6b73dacc73ee6dc5cd8789c95410b4b9ff906e351517be31e5",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-007_Amendment_No._5_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "174297af362c83085cb346d11c6a5996f29a654208793c8d32e9c93e8f9d75a3",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-008_Amendment_No._6_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "a31db6282b12712b0b77e09fc2fedf49821ff98496fcc92bcde83dce33fc1e31",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-009_Amendment_No._7_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "7d4e64d22cd9ddf1631407b47756e7d3ab2f978088d4c88f2d07c4884ebfb534",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-010_Amendment_No._8_to_Tender_CEG2786P23.url",
+      "size_bytes": 92,
+      "sha256": "b99f03e1ea454044ead843dbecca579f17bc51c994c577604f6f86c98659da53",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "01_PUBLIC_ORIGINALS/SRC-011_Pre-Tender_OIL_KGB_DSF-II_DEV-001_2022_-_Drilling_Unit.url",
+      "size_bytes": 105,
+      "sha256": "2930644ae0ec7b927046d6fd75ea63bbbd0dc84ad5ae63b471f8c5d4ac4ff168",
+      "format": "url",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P2"
+    },
+    {
+      "path": "02_PROJECT_CONTEXT/FACILITY_REGISTER.xlsx",
+      "size_bytes": 6494,
+      "sha256": "081a7a0f54534462029b38394f7faf270ca6f4ba0818d571cac809ad888d13d4",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "02_PROJECT_CONTEXT/PROJECT_OVERVIEW.md",
+      "size_bytes": 531,
+      "sha256": "4b792cf8654f806d566b9040d2fe096f791fc676399ada7b85dff508e7a97895",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "02_PROJECT_CONTEXT/PROJECT_SCOPE.md",
+      "size_bytes": 511,
+      "sha256": "8fde2b7abada654fff17fb820d6a7c2dc88e97593ed7c1c240f6aaabbf784a0a",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "02_PROJECT_CONTEXT/PROJECT_STAKEHOLDERS.md",
+      "size_bytes": 634,
+      "sha256": "b996f8594121d0f61dd8718ec6955b1a3edb2dec99f7ebeec55bd5d36256e905",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "03_BASELINE/ACTIVITY_NETWORK.xlsx",
+      "size_bytes": 19223,
+      "sha256": "95f82189c6fb62892825920958084a86fac411cf8a6e473b31678fbab4b33e12",
+      "format": "xlsx",
+      "data_class": "DERIVED + PUBLIC-FACT rules",
+      "read_priority": "P1"
+    },
+    {
+      "path": "03_BASELINE/BASELINE_SCHEDULE_REV00.xlsx",
+      "size_bytes": 45450,
+      "sha256": "91c37388f82bb1412c608daa7389fe6640a0fec92307d6aec1f36a851809ca51",
+      "format": "xlsx",
+      "data_class": "DERIVED + PUBLIC-FACT rules",
+      "read_priority": "P0"
+    },
+    {
+      "path": "03_BASELINE/MILESTONE_REGISTER.xlsx",
+      "size_bytes": 6378,
+      "sha256": "54ecad6d5e100ca80fadebff4e75472f8388a4a957166f374119de933aab2b0f",
+      "format": "xlsx",
+      "data_class": "DERIVED + PUBLIC-FACT rules",
+      "read_priority": "P1"
+    },
+    {
+      "path": "03_BASELINE/PROJECT_CALENDAR.xlsx",
+      "size_bytes": 6279,
+      "sha256": "5628fc7271280053ea73a81d5ca78d0b93dda5c6d19a1980485db9eb8e2a1d21",
+      "format": "xlsx",
+      "data_class": "DERIVED + PUBLIC-FACT rules",
+      "read_priority": "P1"
+    },
+    {
+      "path": "03_BASELINE/WBS.xlsx",
+      "size_bytes": 6223,
+      "sha256": "6e3fab2966abae15f4e786cc4e295702e2c2f5a85d2c80f5a0ff121b7b7ccdd0",
+      "format": "xlsx",
+      "data_class": "DERIVED + PUBLIC-FACT rules",
+      "read_priority": "P1"
+    },
+    {
+      "path": "04_PROCUREMENT/LONG_LEAD_ITEMS.xlsx",
+      "size_bytes": 8622,
+      "sha256": "941d40d7d45c696dde35f1988ffbf8c0faf32d28b21e312cf2b6b5d3dd2df0b8",
+      "format": "xlsx",
+      "data_class": "DERIVED / SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "04_PROCUREMENT/MATERIAL_REGISTER.xlsx",
+      "size_bytes": 8972,
+      "sha256": "528f38dd8be62f3355c82868f99ce953f1573bbbee78f3505cc411eea4927cff",
+      "format": "xlsx",
+      "data_class": "DERIVED / SYNTHETIC-TEST",
+      "read_priority": "P0"
+    },
+    {
+      "path": "04_PROCUREMENT/PROCUREMENT_SCHEDULE.xlsx",
+      "size_bytes": 8136,
+      "sha256": "49b195e5f441b2b09212635a12d5c05432192dc8245d7efd0b9a55fc7feb685f",
+      "format": "xlsx",
+      "data_class": "DERIVED / SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "04_PROCUREMENT/VENDOR_DOCUMENT_REGISTER.xlsx",
+      "size_bytes": 7105,
+      "sha256": "9f76aefc716387983cecdb239ccca156f211151f120b2df61a0e10e3e19618a7",
+      "format": "xlsx",
+      "data_class": "DERIVED / SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "05_RESOURCES/EQUIPMENT_REGISTER.xlsx",
+      "size_bytes": 7010,
+      "sha256": "e0efc8719f3957ae1a2ef8f44e41dc4db96f96e8f68381ccda1c57bdc7bb55c9",
+      "format": "xlsx",
+      "data_class": "DERIVED + selected PUBLIC-FACT categories",
+      "read_priority": "P1"
+    },
+    {
+      "path": "05_RESOURCES/MARINE_SPREAD_PLAN.xlsx",
+      "size_bytes": 6481,
+      "sha256": "63b070634b2a779a2caaea05540dba9d49176bf65c1853e04f66b1085dc15089",
+      "format": "xlsx",
+      "data_class": "DERIVED + selected PUBLIC-FACT categories",
+      "read_priority": "P1"
+    },
+    {
+      "path": "05_RESOURCES/RESOURCE_CALENDAR.xlsx",
+      "size_bytes": 6578,
+      "sha256": "33e2d31d3f1e6d374679546d3da2390e395812e022bfb6a6e03fc48b7316734c",
+      "format": "xlsx",
+      "data_class": "DERIVED + selected PUBLIC-FACT categories",
+      "read_priority": "P1"
+    },
+    {
+      "path": "05_RESOURCES/VESSEL_REGISTER.xlsx",
+      "size_bytes": 7317,
+      "sha256": "69fc629f5669d77b628995c442d87ae973e7aadb26804a95b596292b34e4458e",
+      "format": "xlsx",
+      "data_class": "DERIVED + selected PUBLIC-FACT categories",
+      "read_priority": "P1"
+    },
+    {
+      "path": "06_CONSTRAINTS/APPROVAL_REGISTER.xlsx",
+      "size_bytes": 6767,
+      "sha256": "5562f7de5dcb6f4fb2a5ce76fbefcf90f0bb2f024a293d391ffbce01ab5754de",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "06_CONSTRAINTS/CONSTRAINTS_AND_RULES.xlsx",
+      "size_bytes": 8956,
+      "sha256": "820afcda9ed19b7f5f9d1910fbb30843b736d83d64f3a27b4a2ee4814aeb05de",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "06_CONSTRAINTS/OPERATION_WINDOWS.xlsx",
+      "size_bytes": 6763,
+      "sha256": "ab6cfb88ddc3ca552bf50200e2d03a397cfffd0354598ade505a2331992a46af",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "06_CONSTRAINTS/RISK_REGISTER.xlsx",
+      "size_bytes": 7619,
+      "sha256": "d393c7f0898ec0adba9381162d919e4715a9fb49dc2ad7f70628550b43496abc",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "07_PROGRESS/CURRENT_PROGRESS_REV01.xlsx",
+      "size_bytes": 22903,
+      "sha256": "700cd013b54186f5398df53152303bff16cddecc7770fb3e80f2f1dc7ab5df42",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P0"
+    },
+    {
+      "path": "07_PROGRESS/MONTHLY_REPORT_M15.md",
+      "size_bytes": 390,
+      "sha256": "f0936f9f7079debf93de31f3e41dd31164955b1a8f9931f3dbec24a6110cf1c1",
+      "format": "md",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "07_PROGRESS/MONTHLY_REPORT_M16.md",
+      "size_bytes": 561,
+      "sha256": "ab28454dcb4ae5719ab12154607ef29135513ffcc9461cfcc39a50cf810c704b",
+      "format": "md",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "07_PROGRESS/ONE_MONTH_LOOKAHEAD.xlsx",
+      "size_bytes": 6900,
+      "sha256": "9f594dc9db204ef454f30b16dcd27a3b5ca5ad2f1064639bff9ea5205d55ddb8",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "08_CHANGE_SCENARIOS/CHANGE_001_PUBLIC_AMENDMENT_6.md",
+      "size_bytes": 731,
+      "sha256": "364d131df9c250c3506963cab87ce9c25af97121f6a7f7952fa2ad69207ee3c1",
+      "format": "md",
+      "data_class": "PUBLIC-FACT",
+      "read_priority": "P1"
+    },
+    {
+      "path": "08_CHANGE_SCENARIOS/CHANGE_002_MATERIAL_DELAY.xlsx",
+      "size_bytes": 10882,
+      "sha256": "3947c3a1d91b335519e234982a1558abd8d52fbc59d7396244a88aeaa61d2033",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P0"
+    },
+    {
+      "path": "08_CHANGE_SCENARIOS/CHANGE_003_VESSEL_DELAY.xlsx",
+      "size_bytes": 10688,
+      "sha256": "563a5ac92d1cd8228ec2270f4e474d7f3496bd270b14c6d717dce9066904aaa3",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "08_CHANGE_SCENARIOS/CHANGE_004_WEATHER_WINDOW.xlsx",
+      "size_bytes": 10545,
+      "sha256": "5946e7e024811e367ea8ec121ff02387f38d751b7f2ba98afb950abcfe502b84",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "09_EXPECTED_RESULTS/ACCEPTANCE_CRITERIA.md",
+      "size_bytes": 656,
+      "sha256": "54ff0d58910d9ab6e66eef63efdca5e2344fe72d10aac1ad8b8fcd130a5a3895",
+      "format": "md",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "09_EXPECTED_RESULTS/EXPECTED_MILESTONE_IMPACT.xlsx",
+      "size_bytes": 6252,
+      "sha256": "bb9f8df3eefada8b71a9f18b2ab518c1d19e2ebff7932b4965d3b9e20265b939",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "09_EXPECTED_RESULTS/IMPACT_CHAIN_CHANGE_002.md",
+      "size_bytes": 661,
+      "sha256": "f1df87a1b34023ca4c573addf2bcac01a4d22b9f6bd02227cb763736da1f288a",
+      "format": "md",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P1"
+    },
+    {
+      "path": "09_EXPECTED_RESULTS/MANUAL_ADJUSTED_SCHEDULE_CHANGE_002.xlsx",
+      "size_bytes": 26187,
+      "sha256": "82c557b2f6daec0d595d722487d5c7dda822ef7f772fae0eee03111f51df951e",
+      "format": "xlsx",
+      "data_class": "SYNTHETIC-TEST",
+      "read_priority": "P0"
+    },
+    {
+      "path": "10_AGENT_STATE/ALIAS_DICTIONARY.json",
+      "size_bytes": 613,
+      "sha256": "a0a29a340ddc2bc69cfe45fb915eea0907b6db1ba7ea4b833031c5775de37463",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/CHANGE_LOG.md",
+      "size_bytes": 453,
+      "sha256": "42da427959c883e73d7a6ba4784c2d60e0b8921634cc263337fcfbe6dbd67c50",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/CONFLICT_REGISTER.json",
+      "size_bytes": 1254,
+      "sha256": "e75682c60831e233f762d38b5be5b16af93909ac328ab62c0a99bd12e3135edf",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/DECISION_LOG.md",
+      "size_bytes": 412,
+      "sha256": "6a345a68ae55dce310dc7ff335fb8ea59cbb13cbc0c491bdc78dfbf09e714d7c",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/DOCUMENT_PARSE_INDEX.md",
+      "size_bytes": 352,
+      "sha256": "2a6f33bbafbaf28573e947066db3fc8895f8ce013eac327408950bbb281644d3",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/EVIDENCE_INDEX.xlsx",
+      "size_bytes": 11530,
+      "sha256": "e8b7336819397529facd0f41b2ac537b1a75fb31cfcc644b9cf85ce0b83170ef",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/FILE_INDEX.md",
+      "size_bytes": 8765,
+      "sha256": "05511542cb0b34d35028cf94e04ee57aeead14cc5d1b9d99036df89bfeadabb4",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/FILE_INDEX.xlsx",
+      "size_bytes": 10920,
+      "sha256": "0a7bd53404e2a7d059f2805b4b396a4c25ca29bb66b2b58f32352790948a2a68",
+      "format": "xlsx",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/INGESTION_LOG.md",
+      "size_bytes": 208,
+      "sha256": "1c88ec8221e436990499554a93a3ce00375bec21eeb578e745bdd46702f44f24",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/KNOWLEDGE_FACTS.json",
+      "size_bytes": 18668,
+      "sha256": "6da0e3f867f588b12cdc3edeba7de97c7ed5ba746180777e03880d0a4c8f27bd",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/KNOWLEDGE_OBJECTS.json",
+      "size_bytes": 68952,
+      "sha256": "2f218aff287ba11ef363388046c67a7b9c5ecb614844d91ad7399a1c4da3d9e9",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/KNOWLEDGE_RELATIONS.json",
+      "size_bytes": 94960,
+      "sha256": "60c96a9e230d19c4c183e05c9e2f53717d4180da260093541349d0bab53e522c",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/PENDING_CONFIRMATIONS.json",
+      "size_bytes": 1065,
+      "sha256": "894783f5c64ae69db0ad99fffa8b64bd68699d3d15aaa572633a1a4daa93d498",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/PROJECT_KNOWLEDGE_BASE.md",
+      "size_bytes": 1260,
+      "sha256": "4630b60dc1c4ed17da069bc8d9312054e5d6d0aa6d104c88f06213c74b93297b",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/PROJECT_STATE.json",
+      "size_bytes": 113893,
+      "sha256": "d87e112247e51cc544b004edb644536128692c1ad4a940de4c3c99b2a4169103",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    },
+    {
+      "path": "10_AGENT_STATE/RETRIEVAL_LOG.md",
+      "size_bytes": 296,
+      "sha256": "3ac6616359bca24ccd5d272a8d300c9d07329215104c191538f5c882d211e545",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "10_AGENT_STATE/SOURCE_REGISTRY.json",
+      "size_bytes": 4478,
+      "sha256": "3b2d302be174e03cd04d633f7ea691a0dd2275c2e8a0bf5f2192304a3a7c1989",
+      "format": "json",
+      "data_class": "MIXED",
+      "read_priority": "P1"
+    },
+    {
+      "path": "START_HERE.md",
+      "size_bytes": 1036,
+      "sha256": "5779a13c787d9875c27eb2b035e6e7fca928aab5fcd1dda1c1bd7c771a486577",
+      "format": "md",
+      "data_class": "MIXED",
+      "read_priority": "P0"
+    }
+  ]
+}

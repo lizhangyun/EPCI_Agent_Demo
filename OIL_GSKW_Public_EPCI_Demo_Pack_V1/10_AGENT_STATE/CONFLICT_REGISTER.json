@@ -1,0 +1,35 @@
+[
+  {
+    "conflict_id": "CF-001",
+    "object_id": "FAC-DCW2",
+    "source_a": "SRC-004 original tender / earlier drawing set",
+    "value_a": "West monopod concept",
+    "source_b": "SRC-008 Amendment No. 6",
+    "value_b": "West tripod similar to East",
+    "recommended_resolution": "Treat Amendment 6 as superseding after human confirmation.",
+    "status": "pending_confirmation",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "conflict_id": "CF-002",
+    "object_id": "MARINE_STRATEGY",
+    "source_a": "SRC-004 original tender options",
+    "value_a": "Included a single-campaign Option 2",
+    "source_b": "SRC-008 Amendment No. 6",
+    "value_b": "Option 2 deleted; two campaigns retained",
+    "recommended_resolution": "Use two-campaign strategy after human confirmation.",
+    "status": "pending_confirmation",
+    "data_class": "PUBLIC-FACT"
+  },
+  {
+    "conflict_id": "CF-003",
+    "object_id": "MAT-DCE-WHCP",
+    "source_a": "DERIVED baseline",
+    "value_a": "2026-01-17",
+    "source_b": "CHG-002 synthetic scenario",
+    "value_b": "2026-05-10",
+    "recommended_resolution": "Keep baseline history and record the new forecast as a SYNTHETIC-TEST change.",
+    "status": "test_change_pending",
+    "data_class": "SYNTHETIC-TEST"
+  }
+]
