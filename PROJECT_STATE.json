@@ -11,7 +11,7 @@
     "project_finish": "2026-10-14",
     "data_class_project": "DERIVED",
     "data_class_data_date": "SYNTHETIC-TEST",
-    "status": "Stage 4 completed; ready for Stage 5 adjustment plan"
+    "status": "Stage 5 confirmed (Plan B, DEC-009); ready for Stage 6 export"
   },
   "stage_status": {
     "stage_1_material_analysis": {
@@ -65,12 +65,39 @@
       "scenarios_analyzed": ["CHG-001", "CHG-002", "CHG-003", "CHG-004"],
       "baseline_model": "baseline_model.json",
       "report": "阶段4_变更影响分析报告.md",
+      "change_log": "CHANGE_LOG_REV02.md",
+      "change_log_prev": "OIL_GSKW_Public_EPCI_Demo_Pack_V1/10_AGENT_STATE/CHANGE_LOG.md",
       "chg002_validation": "12/12 expected results matched",
       "recovery_actions": 7,
-      "human_approval_items": 9
+      "human_approval_items": 9,
+      "acceptance_criteria_met": "11/11 (REV02 updates criterion #12 traceability)"
     },
     "stage_5_adjustment_plan": {
-      "status": "not_started"
+      "status": "confirmed",
+      "completed_at": "2026-07-22T23:25:00+08:00",
+      "confirmed_at": "2026-07-22T23:33:00+08:00",
+      "decision_id": "DEC-009",
+      "input_change_log": "CHANGE_LOG_REV02.md",
+      "input_decision_log": "DECISION_LOG.md",
+      "input_baseline_model": "baseline_model.json",
+      "input_change_analysis_report": "阶段4_变更影响分析报告.md",
+      "report": "阶段5_调整方案报告.md",
+      "plans_designed": ["A_unmitigated", "B_full_recovery", "C_selective_recovery"],
+      "selected_plan": "B_full_recovery",
+      "recovery_measures_total": 7,
+      "recovery_measures_adopted": 7,
+      "milestone_result": {"MS-003": "within_buffer_6d", "MS-004": "within_buffer_19d"},
+      "window_conflicts_resolved": "WIN-007 resolved; WIN-004/005/008 minor COM-001 conflict",
+      "user_decisions": {
+        "M1": "Plan B (full recovery)",
+        "M2": "REC-005 HLV extension approved",
+        "M3": "REC-006 SIMOPS parallel approved",
+        "M4": "MS-003 buffer +6d acceptable",
+        "M5": "Alternative HLV investigation initiated",
+        "M6": "Post-cyclone equipment inspection arranged"
+      },
+      "human_approval_items": 7,
+      "pending_user_decisions": 0
     },
     "stage_6_export_history": {
       "status": "not_started"
