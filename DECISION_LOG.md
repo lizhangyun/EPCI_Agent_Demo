@@ -68,6 +68,32 @@
 
 ---
 
+## DEC-006 里程碑数量差异（11 vs 5）查清
+
+| 项 | 内容 |
+|---|---|
+| 决策时间 | 2026-07-22 22:30 |
+| 决策人 | 用户（Josh） |
+| 决策内容 | BASELINE_SCHEDULE Summary 的 Milestones=11 指 Schedule 中 Activity_Type=Milestone 的活动行（11 个），MILESTONE_REGISTER 的 5 条（MS-001~005）是正式注册的合同/项目里程碑。两套是不同维度，不冲突。 |
+| 决策依据 | Python 交叉比对：Schedule 有 11 个 Milestone-type 行（PM-001/010/014, EPL-014, WPL-013, ON-001/018, MAR-007/011/014, COM-008），MILESTONE_REGISTER 有 5 条（MS-001~005 映射到其中 5 个活动）。 |
+| 影响范围 | 阶段 3 基线规划以 MILESTONE_REGISTER 5 条为准；Schedule 中的 11 个 Milestone-type 活动作为活动节点参考。 |
+| 数据分类 | DERIVED |
+| 状态 | 已确认 |
+
+## DEC-007 关键路径计算方式
+
+| 项 | 内容 |
+|---|---|
+| 决策时间 | 2026-07-22 22:30 |
+| 决策人 | 用户（Josh） |
+| 决策内容 | 阶段 3 基线规划使用 Excel 静态值（Critical_Flag + Total_Float_Days），不做 CPM 独立重算。Agent 的价值在变更影响分析而非重新算 CPM。 |
+| 决策依据 | Demo 目标是展示 Agent 的分析能力（变更影响链、延误传播、里程碑违约判定），非展示 CPM 计算能力。Excel 已提供 Critical_Flag 和 Float 值。 |
+| 影响范围 | 阶段 3 直接用静态值；阶段 4 变更分析时，延误传播基于活动关系链而非重新跑 CPM。 |
+| 数据分类 | DERIVED |
+| 状态 | 已确认 |
+
+---
+
 ## 决策汇总
 
 | 决策 ID | 内容 | 状态 |
@@ -77,3 +103,5 @@
 | DEC-003 | MAT-DCE-WHCP 不可替代 | ✅ 已确认 |
 | DEC-004 | 接受 MS-003/004 违约 | ✅ 已确认 |
 | DEC-005 | 接受 Blocked 延误，进入变更分析 | ✅ 已确认 |
+| DEC-006 | 里程碑 11 vs 5 差异查清：不同维度不冲突 | ✅ 已确认 |
+| DEC-007 | 用 Excel 静态值，不做 CPM 重算 | ✅ 已确认 |
