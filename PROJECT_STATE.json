@@ -11,7 +11,7 @@
     "project_finish": "2026-10-14",
     "data_class_project": "DERIVED",
     "data_class_data_date": "SYNTHETIC-TEST",
-    "status": "Stage 5 confirmed (Plan B, DEC-009); ready for Stage 6 export"
+    "status": "Stage 6 completed; all 6 stages done, project deliverable"
   },
   "stage_status": {
     "stage_1_material_analysis": {
@@ -100,7 +100,27 @@
       "pending_user_decisions": 0
     },
     "stage_6_export_history": {
-      "status": "not_started"
+      "status": "completed",
+      "completed_at": "2026-07-23T21:35:00+08:00",
+      "updated_at": "2026-07-23T21:55:00+08:00",
+      "decision_basis": "DEC-009 (Plan B adopted, M1~M6 confirmed)",
+      "export_report": "阶段6_导出报告.md",
+      "execution_plan": "方案B_调整后执行计划.md",
+      "traceability_matrix": "分析成果追溯矩阵.md",
+      "adjusted_excel_files": [
+        "ADJUSTED_SCHEDULE_PLAN_B_REV02.xlsx",
+        "MATERIAL_REGISTER_REV02.xlsx",
+        "VESSEL_REGISTER_REV02.xlsx",
+        "OPERATION_WINDOWS_REV02.xlsx",
+        "CURRENT_PROGRESS_REV02_PLAN_B.xlsx",
+        "MILESTONE_REGISTER_REV02.xlsx"
+      ],
+      "acceptance_criteria_met": "12/12",
+      "decisions_traced": "DEC-001~009 (9/9)",
+      "changes_traced": "CHG-001~004 (4/4)",
+      "chg002_validation": "12/12 (1 partial - statistical caliber difference, no substantive impact)",
+      "original_files_modified": 0,
+      "new_files_created": 9
     }
   },
   "confirmed_facts_and_rules": [
